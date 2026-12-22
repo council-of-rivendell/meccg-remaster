@@ -14,7 +14,7 @@ If you want to report any issues with this remaster, you can send an email to [i
 
 **Developed by:** Kodi
 
-**Contributors:** Pedro Mellado, Mordakai, Durin's Son, Alaster, jarruego, Filgonfin, Jaume Sabaté, Pegaso, Theo
+**Contributors:** Pedro Mellado, Mordakai, Durin's Son, Alaster, jarruego, Filgonfin, Jaume Sabaté, Pegaso
 
 **Special thanks to:** Coleman Charlton, Eric Dane, Temujin, Vastor, rezwits
 
